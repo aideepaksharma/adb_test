@@ -1,0 +1,11 @@
+For Setup
+step 1: $env:ADBREW_CODEBASE_PATH = "$PWD\src"
+
+For Start
+step 2: docker-compose up -d
+
+For Closing
+step 3: docker-compose down
+
+For Show Logs
+Step 4: docker logs -f app
